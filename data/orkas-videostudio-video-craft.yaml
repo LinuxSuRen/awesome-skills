@@ -1,0 +1,7 @@
+name: "OrkasVideoStudio video-craft"
+link: "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/e643d7d1128f333f0898e730a72e788b97362f8b/packages/skills/video-craft"
+kind: "Product Video"
+creator: "Orkas-AI"
+description: "Guides agents through hooks, pacing, typography, motion, captions, audio, and a pre-publish review for product videos."
+platforms: "Claude Code, Codex"
+verified_at: "2026-12-31"
